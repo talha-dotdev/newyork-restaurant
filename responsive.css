@@ -1,0 +1,317 @@
+/* ═══════════════════════════════════════════════
+   NEW YORK RESTAURANT — Responsive Design
+   Clean, complete media queries
+═══════════════════════════════════════════════ */
+
+/* ── TABLET (max 1024px) ── */
+@media (max-width: 1024px) {
+
+  /* Dish grid: 2 columns instead of 4 */
+  .dish-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  /* Chef and story sections */
+  .chef,
+  .our-story,
+  .chef-section {
+    gap: 40px;
+    padding: 80px 6%;
+  }
+
+  /* Contact section */
+  .contact-section {
+    gap: 40px;
+    padding: 80px 6%;
+  }
+
+  /* General section padding */
+  .featured-dishes,
+  .why-us,
+  .gallery,
+  .testimonials,
+  .reservation,
+  .footer {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+}
+
+/* ── MOBILE (max 768px) ── */
+@media (max-width: 768px) {
+
+  /* Prevent horizontal scroll */
+  body { overflow-x: hidden; }
+
+  /* ── NAVBAR ── */
+  .hamburger { display: flex; }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--maroon-900);
+    flex-direction: column;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    z-index: 999;
+  }
+
+  .navbar.active { max-height: 400px; }
+
+  .nav-link {
+    padding: 16px 24px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+  }
+
+  /* ── HERO SECTIONS ── */
+  .hero {
+    min-height: 100svh;
+  }
+
+  .menu-hero,
+  .about-hero,
+  .gallery-hero,
+  .reservation-hero,
+  .contact-hero {
+    min-height: 60vh;
+    padding: 100px 20px 60px;
+  }
+
+  .hero2 {
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+  }
+
+  .menu-hero h1,
+  .about-content h1,
+  .gallery-hero-content h1,
+  .reservation-hero-content h1,
+  .contact-hero-content h1 {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+    letter-spacing: -1px;
+  }
+
+  .quick-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* ── DISH GRID ── */
+  .featured-dishes { padding: 60px 5%; }
+
+  .dish-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dish-card img { height: 260px; }
+
+  /* ── WHY CHOOSE US ── */
+  .why-us { padding: 70px 5%; }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-card { padding: 30px 20px; }
+
+  /* ── CHEF SECTION ── */
+  .chef {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 70px 5%;
+    text-align: center;
+  }
+
+  .chef-stats { justify-content: center; gap: 25px; }
+
+  .chef .dish-btn { display: inline-block; }
+
+  /* ── GALLERY ── */
+  .gallery { padding: 70px 5%; }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .gallery-grid img { height: 200px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials { padding: 70px 5%; }
+
+  .testimonial-grid { grid-template-columns: 1fr; gap: 20px; }
+
+  .testimonial-card { padding: 25px; }
+
+  /* ── CONTACT SECTION ── */
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 70px 5%;
+  }
+
+  .map iframe { height: 320px; }
+
+  .contact-info {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 70px 5%;
+  }
+
+  .contact-card { padding: 30px 20px; }
+
+  /* ── CONTACT FORM ── */
+  .contact-form-section { padding: 70px 5%; }
+
+  /* ── MAP ── */
+  .map-section { padding: 70px 5%; }
+  .map-container iframe { height: 320px; }
+
+  /* ── RESERVATION ── */
+  .reservation { padding: 70px 5%; }
+
+  .reservation-form { width: 100%; }
+
+  .reservation-form input,
+  .reservation-form textarea {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  /* ── OUR STORY ── */
+  .our-story {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 70px 5%;
+    text-align: center;
+  }
+
+  .story-image img { width: 100%; }
+
+  /* ── CHEF SECTION (about page) ── */
+  .chef-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 70px 5%;
+    text-align: center;
+  }
+
+  /* ── WHY GRID ── */
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* ── GALLERY SECTION ── */
+  .gallery-section { padding: 70px 5%; }
+
+  .gallery-item img { height: 220px; }
+
+  /* ── RESERVATION SECTION ── */
+  .reservation-section { padding: 70px 5%; }
+
+  /* ── MENU SECTION ── */
+  .menu-section { padding: 70px 5%; }
+
+  .menu-grid { grid-template-columns: 1fr; gap: 20px; }
+
+  .menu-categories {
+    gap: 10px;
+    padding: 25px 15px;
+  }
+
+  .menu-categories a {
+    padding: 10px 18px;
+    font-size: 0.88rem;
+  }
+
+  /* ── FOOTER ── */
+  .footer { padding: 60px 5% 20px; }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .social-icons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .footer-bottom { margin-top: 40px; }
+
+  /* ── SCROLL TO TOP ── */
+  #scrollTopBtn {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+    bottom: 20px;
+    right: 20px;
+  }
+
+}
+
+/* ── SMALL MOBILE (max 480px) ── */
+@media (max-width: 480px) {
+
+  /* Header */
+  .inner-header { padding: 12px 16px; }
+  .brand-name { font-size: 1rem; }
+
+  /* Hero */
+  .hero2 { font-size: 1.6rem; }
+  .hero-text { font-size: 0.93rem; }
+
+  /* Sections */
+  .featured-dishes,
+  .why-us,
+  .gallery,
+  .testimonials,
+  .reservation,
+  .chef,
+  .our-story,
+  .contact-section,
+  .menu-section,
+  .gallery-section,
+  .map-section,
+  .contact-form-section,
+  .reservation-section { padding: 55px 4%; }
+
+  /* Dish cards */
+  .dish-card img { height: 220px; }
+  .dish-content { padding: 16px; }
+  .price { font-size: 1.15rem; margin: 12px 0; }
+
+  /* Gallery: 1 column on very small screens */
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-grid img { height: 220px; }
+  .gallery-item img { height: 200px; }
+
+  /* Testimonials */
+  .testimonial-card { padding: 20px; }
+
+  /* Chef stats */
+  .chef-stats { gap: 20px; }
+  .chef-stats h3 { font-size: 1.6rem; }
+
+  /* Map */
+  .map iframe,
+  .map-container iframe { height: 260px; }
+
+  /* Footer */
+  .footer-box h2,
+  .footer-box h3 { font-size: 1.1rem; }
+
+  /* Lightbox */
+  .close-lightbox { top: 15px; right: 20px; font-size: 38px; }
+
+}
